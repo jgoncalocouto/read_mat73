@@ -1,0 +1,12 @@
+# Core scientific stack
+numpy>=1.23
+pandas>=2.0
+
+# MATLAB HDF5 reader
+h5py>=3.8
+
+# Streamlit web app
+streamlit>=1.36
+
+# Plotting
+plotly>=5.22
